@@ -1,21 +1,21 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-11-28T23:44:59.896328+00:00
-Range: 2026-11-15 → 2026-11-28
+Generated: 2026-11-29T03:58:20.916762+00:00
+Range: 2026-11-16 → 2026-11-29
 
 ## Summary
-- Workouts: 12
-- Time: 13.13 h
-- Distance: 360.381 km
-- Training load: 1370.0
-- Activities by type: {'strength_training': 4, 'virtual_ride': 7, 'gravel_cycling': 1}
+- Workouts: 10
+- Time: 11.71 h
+- Distance: 330.953 km
+- Training load: 1089.8
+- Activities by type: {'strength_training': 3, 'virtual_ride': 6, 'gravel_cycling': 1}
 
 ## Recovery
-- Qualitative: adequate
-- Sleep score: 77
-- HRV (last night): 48 ms
-- Body Battery high: 74
-- Stress avg: 33
+- Qualitative: poor
+- Sleep score: None
+- HRV (last night): None ms
+- Body Battery high: 26
+- Stress avg: 30
 
 ## Recent Activities
 - 2026-11-26: strength_training — Strength, 75.4 min, None km, load 19.060714721679688
@@ -28,8 +28,6 @@ Range: 2026-11-15 → 2026-11-28
 - 2026-11-18: virtual_ride — Zwift - Tempo 3x20min, 90.3 min, 57.985 km, load 199.19387817382812
 - 2026-11-18: strength_training — Styrka, 31.4 min, None km, load None
 - 2026-11-17: virtual_ride — Zwift - Z2 wave, 120.3 min, 70.074 km, load 109.213134765625
-- 2026-11-15: strength_training — Styrka, 39.8 min, None km, load None
-- 2026-11-15: virtual_ride — Zwift - Minimum VO2max, 45.2 min, 29.428 km, load 280.2152404785156
 
 ## Notes
 - Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic.
