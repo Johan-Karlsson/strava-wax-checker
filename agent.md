@@ -1,7 +1,7 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-11-29T21:15:58.912792+00:00
-Range: 2026-11-16 → 2026-11-29
+Generated: 2026-11-30T02:44:50.764101+00:00
+Range: 2026-11-17 → 2026-11-30
 
 ## Summary
 - Workouts: 10
@@ -11,11 +11,11 @@ Range: 2026-11-16 → 2026-11-29
 - Activities by type: {'strength_training': 3, 'virtual_ride': 6, 'gravel_cycling': 1}
 
 ## Recovery
-- Qualitative: adequate
-- Sleep score: 75
-- HRV (last night): 48 ms
-- Body Battery high: 80
-- Stress avg: 26
+- Qualitative: strong
+- Sleep score: None
+- HRV (last night): None ms
+- Body Battery high: 89
+- Stress avg: 9
 
 ## Recent Activities
 - 2026-11-26: strength_training — Strength, 75.4 min, None km, load 19.060714721679688
