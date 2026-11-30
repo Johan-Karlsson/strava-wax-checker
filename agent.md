@@ -1,6 +1,6 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-11-30T02:44:50.764101+00:00
+Generated: 2026-11-30T12:24:22.678053+00:00
 Range: 2026-11-17 → 2026-11-30
 
 ## Summary
@@ -12,9 +12,9 @@ Range: 2026-11-17 → 2026-11-30
 
 ## Recovery
 - Qualitative: strong
-- Sleep score: None
-- HRV (last night): None ms
-- Body Battery high: 89
+- Sleep score: 91
+- HRV (last night): 55 ms
+- Body Battery high: 100
 - Stress avg: 9
 
 ## Recent Activities

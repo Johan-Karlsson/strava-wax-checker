@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-11-30T02:44:50.764101+00:00",
+  "fetched_at": "2026-11-30T12:24:22.678053+00:00",
   "range": {
     "start": "2026-11-17",
     "end": "2026-11-30"
@@ -306,17 +306,29 @@
     },
     {
       "date": "2026-11-30",
-      "steps": null,
-      "calories_total": 297,
+      "steps": 52,
+      "calories_total": 565,
       "calories_active": 0,
-      "resting_hr_bpm": 45,
+      "resting_hr_bpm": 44,
       "stress_avg": 9,
-      "body_battery_high": 89,
+      "body_battery_high": 100,
       "body_battery_low": 56,
-      "body_battery_charged": 33,
-      "body_battery_drained": 0,
+      "body_battery_charged": 44,
+      "body_battery_drained": 1,
       "intensity_moderate_min": 0,
-      "intensity_vigorous_min": 0
+      "intensity_vigorous_min": 0,
+      "sleep_score": 91,
+      "sleep_qualifier": "EXCELLENT",
+      "sleep_duration_s": 27720,
+      "sleep_deep_s": 7800,
+      "sleep_light_s": 13980,
+      "sleep_rem_s": 5940,
+      "sleep_awake_s": 480,
+      "hrv_last_night_ms": 55,
+      "hrv_weekly_avg_ms": 54,
+      "hrv_status": "NONE",
+      "hrv_baseline_low_ms": null,
+      "hrv_baseline_high_ms": null
     }
   ],
   "activities": [
@@ -571,9 +583,9 @@
       "virtual_ride": 6,
       "gravel_cycling": 1
     },
-    "avg_sleep_score": 81.38,
-    "avg_hrv_last_night_ms": 53.88,
-    "avg_resting_hr_bpm": 54.09,
+    "avg_sleep_score": 82.44,
+    "avg_hrv_last_night_ms": 54.0,
+    "avg_resting_hr_bpm": 54.0,
     "avg_stress": 22.8,
     "fitness_age": {
       "chronologicalAge": 31,
@@ -619,10 +631,10 @@
     },
     "recovery": {
       "latest_date": "2026-11-30",
-      "sleep_score": null,
-      "hrv_last_night_ms": null,
+      "sleep_score": 91,
+      "hrv_last_night_ms": 55,
       "hrv_vs_baseline": "unknown",
-      "body_battery_high": 89,
+      "body_battery_high": 100,
       "stress_avg": 9,
       "qualitative": "strong"
     }
@@ -630,7 +642,7 @@
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-11-30T02:44:50.764101+00:00",
+  "generated_at": "2026-11-30T12:24:22.678053+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
@@ -648,17 +660,17 @@
       "virtual_ride": 6,
       "gravel_cycling": 1
     },
-    "avg_sleep_score": 81.38,
-    "avg_hrv_last_night_ms": 53.88,
-    "avg_resting_hr_bpm": 54.09,
+    "avg_sleep_score": 82.44,
+    "avg_hrv_last_night_ms": 54.0,
+    "avg_resting_hr_bpm": 54.0,
     "avg_stress": 22.8,
     "recovery_qualitative": "strong",
     "recovery": {
       "latest_date": "2026-11-30",
-      "sleep_score": null,
-      "hrv_last_night_ms": null,
+      "sleep_score": 91,
+      "hrv_last_night_ms": 55,
       "hrv_vs_baseline": "unknown",
-      "body_battery_high": 89,
+      "body_battery_high": 100,
       "stress_avg": 9,
       "qualitative": "strong"
     }
