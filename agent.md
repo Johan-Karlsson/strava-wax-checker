@@ -1,23 +1,24 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-01T02:51:09.779419+00:00
+Generated: 2026-12-01T20:18:29.666645+00:00
 Range: 2026-11-18 → 2026-12-01
 
 ## Summary
-- Workouts: 10
-- Time: 10.78 h
+- Workouts: 11
+- Time: 12.02 h
 - Distance: 295.538 km
-- Training load: 1164.3
-- Activities by type: {'virtual_ride': 6, 'strength_training': 3, 'gravel_cycling': 1}
+- Training load: 1182.5
+- Activities by type: {'strength_training': 4, 'virtual_ride': 6, 'gravel_cycling': 1}
 
 ## Recovery
-- Qualitative: adequate
-- Sleep score: None
-- HRV (last night): None ms
-- Body Battery high: 45
-- Stress avg: 22
+- Qualitative: strong
+- Sleep score: 75
+- HRV (last night): 65 ms
+- Body Battery high: 100
+- Stress avg: 25
 
 ## Recent Activities
+- 2026-12-01: strength_training — Strength, 74.4 min, None km, load 18.11676025390625
 - 2026-11-30: virtual_ride — Zwift -  3x20min, 64.7 min, 34.659 km, load 183.73348999023438
 - 2026-11-26: strength_training — Strength, 75.4 min, None km, load 19.060714721679688
 - 2026-11-25: virtual_ride — Zwift -  3x20min, 90.5 min, 55.3 km, load 207.10183715820312
