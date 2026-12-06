@@ -1,6 +1,6 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-06T13:48:59.432296+00:00
+Generated: 2026-12-06T21:32:07.395556+00:00
 Range: 2026-11-23 → 2026-12-06
 
 ## Summary
@@ -11,11 +11,11 @@ Range: 2026-11-23 → 2026-12-06
 - Activities by type: {'gravel_cycling': 1, 'strength_training': 3, 'virtual_ride': 5}
 
 ## Recovery
-- Qualitative: strong
+- Qualitative: adequate
 - Sleep score: 79
 - HRV (last night): 53 ms
 - Body Battery high: 88
-- Stress avg: 17
+- Stress avg: 29
 
 ## Recent Activities
 - 2026-12-06: gravel_cycling — Gothenburg Gravel/Unpaved Cycling, 196.1 min, 82.405 km, load 200.34161376953125
