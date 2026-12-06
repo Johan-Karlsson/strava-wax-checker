@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-12-05T23:49:35.307983+00:00",
+  "fetched_at": "2026-12-06T04:20:25.013594+00:00",
   "range": {
-    "start": "2026-11-22",
-    "end": "2026-12-05"
+    "start": "2026-11-23",
+    "end": "2026-12-06"
   },
   "availability": {
     "profile": {
@@ -39,32 +39,6 @@
     "display_name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
   "daily": [
-    {
-      "date": "2026-11-22",
-      "steps": 3067,
-      "calories_total": 3203,
-      "calories_active": 1114,
-      "resting_hr_bpm": 47,
-      "stress_avg": 18,
-      "body_battery_high": 100,
-      "body_battery_low": 30,
-      "body_battery_charged": 38,
-      "body_battery_drained": 37,
-      "intensity_moderate_min": 0,
-      "intensity_vigorous_min": 0,
-      "sleep_score": 85,
-      "sleep_qualifier": "GOOD",
-      "sleep_duration_s": 28140,
-      "sleep_deep_s": 3540,
-      "sleep_light_s": 21180,
-      "sleep_rem_s": 3420,
-      "sleep_awake_s": 600,
-      "hrv_last_night_ms": 50,
-      "hrv_weekly_avg_ms": null,
-      "hrv_status": "NONE",
-      "hrv_baseline_low_ms": null,
-      "hrv_baseline_high_ms": null
-    },
     {
       "date": "2026-11-23",
       "steps": 3450,
@@ -406,6 +380,11 @@
       "hrv_status": "NONE",
       "hrv_baseline_low_ms": null,
       "hrv_baseline_high_ms": null
+    },
+    {
+      "date": "2026-12-06",
+      "body_battery_charged": null,
+      "body_battery_drained": null
     }
   ],
   "activities": [
@@ -600,70 +579,21 @@
       },
       "calories": 587.0,
       "elevation_gain_m": 241.0
-    },
-    {
-      "id": 25164501011,
-      "name": "Zwift - Z2 wave 90min",
-      "type": "virtual_ride",
-      "start_local": "2026-11-22 15:15:53",
-      "duration_s": 5462.0,
-      "distance_m": 56332.8515625,
-      "distance_km": 56.333,
-      "avg_hr_bpm": 130.0,
-      "max_hr_bpm": 141.0,
-      "avg_pace_min_per_km": 1.62,
-      "training_load": 72.90969848632812,
-      "aerobic_te": 3.0,
-      "anaerobic_te": 0.0,
-      "hr_zone_min": {
-        "z1": 3.6,
-        "z2": 86.4,
-        "z3": 0.0,
-        "z4": 0.0,
-        "z5": 0.0
-      },
-      "calories": 987.0,
-      "elevation_gain_m": 85.0
-    },
-    {
-      "id": 25162873292,
-      "name": "Gothenburg Gravel/Unpaved Cycling",
-      "type": "gravel_cycling",
-      "start_local": "2026-11-22 14:03:18",
-      "duration_s": 975.2890014648438,
-      "distance_m": 6877.4501953125,
-      "distance_km": 6.877,
-      "avg_hr_bpm": 132.0,
-      "max_hr_bpm": 152.0,
-      "avg_pace_min_per_km": 2.36,
-      "training_load": 27.187423706054688,
-      "aerobic_te": 1.7000000476837158,
-      "anaerobic_te": 0.4000000059604645,
-      "hr_zone_min": {
-        "z1": 1.8,
-        "z2": 13.9,
-        "z3": 0.5,
-        "z4": 0.0,
-        "z5": 0.0
-      },
-      "calories": 195.0,
-      "elevation_gain_m": 38.0
     }
   ],
   "aggregates": {
-    "activity_count": 10,
-    "total_duration_s": 42102.9,
-    "total_distance_km": 294.912,
-    "total_training_load": 1051.9,
+    "activity_count": 8,
+    "total_duration_s": 35665.6,
+    "total_distance_km": 231.702,
+    "total_training_load": 951.8,
     "activities_by_type": {
       "strength_training": 3,
-      "virtual_ride": 6,
-      "gravel_cycling": 1
+      "virtual_ride": 5
     },
-    "avg_sleep_score": 80.64,
-    "avg_hrv_last_night_ms": 55.57,
-    "avg_resting_hr_bpm": 46.71,
-    "avg_stress": 25.93,
+    "avg_sleep_score": 80.31,
+    "avg_hrv_last_night_ms": 56.0,
+    "avg_resting_hr_bpm": 46.69,
+    "avg_stress": 26.54,
     "fitness_age": {
       "chronologicalAge": 31,
       "fitnessAge": 26.95371302226083,
@@ -715,28 +645,27 @@
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-12-05T23:49:35.307983+00:00",
+  "generated_at": "2026-12-06T04:20:25.013594+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
   "summary": {
     "range": {
-      "start": "2026-11-22",
-      "end": "2026-12-05"
+      "start": "2026-11-23",
+      "end": "2026-12-06"
     },
-    "workouts": 10,
-    "hours": 11.7,
-    "distance_km": 294.912,
-    "training_load": 1051.9,
+    "workouts": 8,
+    "hours": 9.91,
+    "distance_km": 231.702,
+    "training_load": 951.8,
     "activities_by_type": {
       "strength_training": 3,
-      "virtual_ride": 6,
-      "gravel_cycling": 1
+      "virtual_ride": 5
     },
-    "avg_sleep_score": 80.64,
-    "avg_hrv_last_night_ms": 55.57,
-    "avg_resting_hr_bpm": 46.71,
-    "avg_stress": 25.93,
+    "avg_sleep_score": 80.31,
+    "avg_hrv_last_night_ms": 56.0,
+    "avg_resting_hr_bpm": 46.69,
+    "avg_stress": 26.54,
     "recovery_qualitative": "strong",
     "recovery": {
       "latest_date": "2026-12-05",
@@ -836,28 +765,6 @@
       "avg_hr_bpm": 158.0,
       "aerobic_te": 3.799999952316284,
       "anaerobic_te": 2.700000047683716
-    },
-    {
-      "date": "2026-11-22",
-      "name": "Zwift - Z2 wave 90min",
-      "type": "virtual_ride",
-      "duration_min": 91.0,
-      "distance_km": 56.333,
-      "training_load": 72.90969848632812,
-      "avg_hr_bpm": 130.0,
-      "aerobic_te": 3.0,
-      "anaerobic_te": 0.0
-    },
-    {
-      "date": "2026-11-22",
-      "name": "Gothenburg Gravel/Unpaved Cycling",
-      "type": "gravel_cycling",
-      "duration_min": 16.3,
-      "distance_km": 6.877,
-      "training_load": 27.187423706054688,
-      "avg_hr_bpm": 132.0,
-      "aerobic_te": 1.7000000476837158,
-      "anaerobic_te": 0.4000000059604645
     }
   ],
   "purpose": "agent-coaching",
