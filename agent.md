@@ -1,23 +1,24 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-07T12:33:28.600806+00:00
-Range: 2026-11-24 → 2026-12-07
+Generated: 2026-12-08T02:32:35.433633+00:00
+Range: 2026-11-25 → 2026-12-08
 
 ## Summary
 - Workouts: 9
 - Time: 13.18 h
-- Distance: 314.107 km
-- Training load: 1152.1
-- Activities by type: {'gravel_cycling': 1, 'strength_training': 3, 'virtual_ride': 5}
+- Distance: 319.212 km
+- Training load: 1092.8
+- Activities by type: {'virtual_ride': 5, 'gravel_cycling': 1, 'strength_training': 3}
 
 ## Recovery
 - Qualitative: strong
 - Sleep score: 81
 - HRV (last night): 59 ms
 - Body Battery high: 98
-- Stress avg: 16
+- Stress avg: 21
 
 ## Recent Activities
+- 2026-12-07: virtual_ride — Zwift - Minimum VO2max, 45.6 min, 30.971 km, load 149.970703125
 - 2026-12-06: gravel_cycling — Gothenburg Gravel/Unpaved Cycling, 196.1 min, 82.405 km, load 200.34161376953125
 - 2026-12-05: strength_training — Strength, 63.3 min, None km, load 6.2537994384765625
 - 2026-12-04: virtual_ride — Zwift -  3x20min, 90.5 min, 61.037 km, load 227.4734649658203
@@ -26,7 +27,6 @@ Range: 2026-11-24 → 2026-12-07
 - 2026-11-30: virtual_ride — Zwift -  3x20min, 64.7 min, 34.659 km, load 183.73348999023438
 - 2026-11-26: strength_training — Strength, 75.4 min, None km, load 19.060714721679688
 - 2026-11-25: virtual_ride — Zwift -  3x20min, 90.5 min, 55.3 km, load 207.10183715820312
-- 2026-11-24: virtual_ride — Zwift - Minimum VO2max, 45.4 min, 25.866 km, load 209.295166015625
 
 ## Notes
 - Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic.
