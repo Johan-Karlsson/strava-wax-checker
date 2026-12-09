@@ -1,14 +1,14 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-08T13:39:45.490975+00:00
-Range: 2026-11-25 → 2026-12-08
+Generated: 2026-12-09T00:19:25.865328+00:00
+Range: 2026-11-26 → 2026-12-09
 
 ## Summary
-- Workouts: 9
-- Time: 13.18 h
-- Distance: 319.212 km
-- Training load: 1092.8
-- Activities by type: {'virtual_ride': 5, 'gravel_cycling': 1, 'strength_training': 3}
+- Workouts: 8
+- Time: 11.67 h
+- Distance: 263.912 km
+- Training load: 885.7
+- Activities by type: {'virtual_ride': 4, 'gravel_cycling': 1, 'strength_training': 3}
 
 ## Recovery
 - Qualitative: strong
@@ -26,7 +26,6 @@ Range: 2026-11-25 → 2026-12-08
 - 2026-12-01: strength_training — Strength, 74.4 min, None km, load 18.11676025390625
 - 2026-11-30: virtual_ride — Zwift -  3x20min, 64.7 min, 34.659 km, load 183.73348999023438
 - 2026-11-26: strength_training — Strength, 75.4 min, None km, load 19.060714721679688
-- 2026-11-25: virtual_ride — Zwift -  3x20min, 90.5 min, 55.3 km, load 207.10183715820312
 
 ## Notes
 - Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic.

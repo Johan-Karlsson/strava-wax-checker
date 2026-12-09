@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-12-08T13:39:45.490975+00:00",
+  "fetched_at": "2026-12-09T00:19:25.865328+00:00",
   "range": {
-    "start": "2026-11-25",
-    "end": "2026-12-08"
+    "start": "2026-11-26",
+    "end": "2026-12-09"
   },
   "availability": {
     "profile": {
@@ -39,33 +39,6 @@
     "display_name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
   "daily": [
-    {
-      "date": "2026-11-25",
-      "steps": 5767,
-      "calories_total": 3448,
-      "calories_active": 1359,
-      "resting_hr_bpm": 47,
-      "stress_avg": 36,
-      "body_battery_high": 91,
-      "body_battery_low": 13,
-      "body_battery_charged": 63,
-      "body_battery_drained": 78,
-      "intensity_moderate_min": 0,
-      "intensity_vigorous_min": 3,
-      "sleep_score": 80,
-      "sleep_qualifier": "GOOD",
-      "sleep_duration_s": 25740,
-      "sleep_deep_s": 9420,
-      "sleep_light_s": 13440,
-      "sleep_rem_s": 2880,
-      "sleep_awake_s": 660,
-      "hrv_last_night_ms": 63,
-      "hrv_weekly_avg_ms": 57,
-      "hrv_status": "NONE",
-      "hrv_baseline_low_ms": null,
-      "hrv_baseline_high_ms": null,
-      "vo2_max": 66.0
-    },
     {
       "date": "2026-11-26",
       "steps": 7599,
@@ -386,6 +359,11 @@
       "date": "2026-12-08",
       "body_battery_charged": null,
       "body_battery_drained": null
+    },
+    {
+      "date": "2026-12-09",
+      "body_battery_charged": null,
+      "body_battery_drained": null
     }
   ],
   "activities": [
@@ -580,46 +558,22 @@
       },
       "calories": 473.0,
       "elevation_gain_m": null
-    },
-    {
-      "id": 25197788727,
-      "name": "Zwift -  3x20min",
-      "type": "virtual_ride",
-      "start_local": "2026-11-25 17:36:16",
-      "duration_s": 5428.0,
-      "distance_m": 55300.19140625,
-      "distance_km": 55.3,
-      "avg_hr_bpm": 161.0,
-      "max_hr_bpm": 180.0,
-      "avg_pace_min_per_km": 1.64,
-      "training_load": 207.10183715820312,
-      "aerobic_te": 4.400000095367432,
-      "anaerobic_te": 0.0,
-      "hr_zone_min": {
-        "z1": 3.5,
-        "z2": 10.2,
-        "z3": 18.3,
-        "z4": 58.4,
-        "z5": 0.0
-      },
-      "calories": 1223.0,
-      "elevation_gain_m": 574.0
     }
   ],
   "aggregates": {
-    "activity_count": 9,
-    "total_duration_s": 47445.5,
-    "total_distance_km": 319.212,
-    "total_training_load": 1092.8,
+    "activity_count": 8,
+    "total_duration_s": 42017.5,
+    "total_distance_km": 263.912,
+    "total_training_load": 885.7,
     "activities_by_type": {
-      "virtual_ride": 5,
+      "virtual_ride": 4,
       "gravel_cycling": 1,
       "strength_training": 3
     },
-    "avg_sleep_score": 79.54,
-    "avg_hrv_last_night_ms": 55.77,
+    "avg_sleep_score": 79.5,
+    "avg_hrv_last_night_ms": 55.17,
     "avg_resting_hr_bpm": 47.0,
-    "avg_stress": 27.08,
+    "avg_stress": 26.33,
     "fitness_age": {
       "chronologicalAge": 31,
       "fitnessAge": 26.584607512064558,
@@ -671,28 +625,28 @@
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-12-08T13:39:45.490975+00:00",
+  "generated_at": "2026-12-09T00:19:25.865328+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
   "summary": {
     "range": {
-      "start": "2026-11-25",
-      "end": "2026-12-08"
+      "start": "2026-11-26",
+      "end": "2026-12-09"
     },
-    "workouts": 9,
-    "hours": 13.18,
-    "distance_km": 319.212,
-    "training_load": 1092.8,
+    "workouts": 8,
+    "hours": 11.67,
+    "distance_km": 263.912,
+    "training_load": 885.7,
     "activities_by_type": {
-      "virtual_ride": 5,
+      "virtual_ride": 4,
       "gravel_cycling": 1,
       "strength_training": 3
     },
-    "avg_sleep_score": 79.54,
-    "avg_hrv_last_night_ms": 55.77,
+    "avg_sleep_score": 79.5,
+    "avg_hrv_last_night_ms": 55.17,
     "avg_resting_hr_bpm": 47.0,
-    "avg_stress": 27.08,
+    "avg_stress": 26.33,
     "recovery_qualitative": "strong",
     "recovery": {
       "latest_date": "2026-12-07",
@@ -792,17 +746,6 @@
       "avg_hr_bpm": 107.0,
       "aerobic_te": 0.8999999761581421,
       "anaerobic_te": 0.5
-    },
-    {
-      "date": "2026-11-25",
-      "name": "Zwift -  3x20min",
-      "type": "virtual_ride",
-      "duration_min": 90.5,
-      "distance_km": 55.3,
-      "training_load": 207.10183715820312,
-      "avg_hr_bpm": 161.0,
-      "aerobic_te": 4.400000095367432,
-      "anaerobic_te": 0.0
     }
   ],
   "purpose": "agent-coaching",
