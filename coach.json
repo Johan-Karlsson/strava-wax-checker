@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-12-17T15:20:55.342910+00:00",
+  "fetched_at": "2026-12-17T23:18:15.410818+00:00",
   "range": {
     "start": "2026-12-04",
     "end": "2026-12-17"
@@ -386,8 +386,8 @@
     {
       "date": "2026-12-17",
       "steps": 1263,
-      "calories_total": 775,
-      "calories_active": 21,
+      "calories_total": 1634,
+      "calories_active": 880,
       "resting_hr_bpm": 46,
       "stress_avg": 15,
       "body_battery_high": 100,
@@ -411,6 +411,30 @@
     }
   ],
   "activities": [
+    {
+      "id": 25426325275,
+      "name": "Zwift - Z2 wave 90min",
+      "type": "virtual_ride",
+      "start_local": "2026-12-17 16:57:09",
+      "duration_s": 5466.0,
+      "distance_m": 52959.01171875,
+      "distance_km": 52.959,
+      "avg_hr_bpm": 128.0,
+      "max_hr_bpm": 142.0,
+      "avg_pace_min_per_km": 1.72,
+      "training_load": 79.51162719726562,
+      "aerobic_te": 3.0,
+      "anaerobic_te": 0.0,
+      "hr_zone_min": {
+        "z1": 3.2,
+        "z2": 86.9,
+        "z3": 0.0,
+        "z4": 0.0,
+        "z5": 0.0
+      },
+      "calories": 991.0,
+      "elevation_gain_m": 307.0
+    },
     {
       "id": 25413064710,
       "name": "Strength",
@@ -677,14 +701,14 @@
     }
   ],
   "aggregates": {
-    "activity_count": 11,
-    "total_duration_s": 55499.1,
-    "total_distance_km": 379.28,
-    "total_training_load": 1436.8,
+    "activity_count": 12,
+    "total_duration_s": 60965.1,
+    "total_distance_km": 432.239,
+    "total_training_load": 1516.3,
     "activities_by_type": {
+      "virtual_ride": 6,
       "strength_training": 4,
       "indoor_cycling": 1,
-      "virtual_ride": 5,
       "gravel_cycling": 1
     },
     "avg_sleep_score": 78.79,
@@ -742,7 +766,7 @@
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-12-17T15:20:55.342910+00:00",
+  "generated_at": "2026-12-17T23:18:15.410818+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
@@ -751,14 +775,14 @@
       "start": "2026-12-04",
       "end": "2026-12-17"
     },
-    "workouts": 11,
-    "hours": 15.42,
-    "distance_km": 379.28,
-    "training_load": 1436.8,
+    "workouts": 12,
+    "hours": 16.93,
+    "distance_km": 432.239,
+    "training_load": 1516.3,
     "activities_by_type": {
+      "virtual_ride": 6,
       "strength_training": 4,
       "indoor_cycling": 1,
-      "virtual_ride": 5,
       "gravel_cycling": 1
     },
     "avg_sleep_score": 78.79,
@@ -777,6 +801,17 @@
     }
   },
   "recent_activities": [
+    {
+      "date": "2026-12-17",
+      "name": "Zwift - Z2 wave 90min",
+      "type": "virtual_ride",
+      "duration_min": 91.1,
+      "distance_km": 52.959,
+      "training_load": 79.51162719726562,
+      "avg_hr_bpm": 128.0,
+      "aerobic_te": 3.0,
+      "anaerobic_te": 0.0
+    },
     {
       "date": "2026-12-16",
       "name": "Strength",
