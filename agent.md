@@ -1,6 +1,6 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-17T02:11:10.834137+00:00
+Generated: 2026-12-17T08:31:27.754450+00:00
 Range: 2026-12-04 → 2026-12-17
 
 ## Summary
@@ -12,10 +12,10 @@ Range: 2026-12-04 → 2026-12-17
 
 ## Recovery
 - Qualitative: strong
-- Sleep score: 84
-- HRV (last night): 58 ms
-- Body Battery high: 92
-- Stress avg: 18
+- Sleep score: 90
+- HRV (last night): 59 ms
+- Body Battery high: 100
+- Stress avg: 15
 
 ## Recent Activities
 - 2026-12-16: strength_training — Strength, 70.4 min, None km, load 25.895706176757812
