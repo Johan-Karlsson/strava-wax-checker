@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-12-19T23:58:29.209476+00:00",
+  "fetched_at": "2026-12-20T04:11:04.982300+00:00",
   "range": {
-    "start": "2026-12-06",
-    "end": "2026-12-19"
+    "start": "2026-12-07",
+    "end": "2026-12-20"
   },
   "availability": {
     "profile": {
@@ -39,33 +39,6 @@
     "display_name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
   "daily": [
-    {
-      "date": "2026-12-06",
-      "steps": 3675,
-      "calories_total": 4393,
-      "calories_active": 2304,
-      "resting_hr_bpm": 48,
-      "stress_avg": 28,
-      "body_battery_high": 88,
-      "body_battery_low": 30,
-      "body_battery_charged": 64,
-      "body_battery_drained": 58,
-      "intensity_moderate_min": 0,
-      "intensity_vigorous_min": 0,
-      "sleep_score": 79,
-      "sleep_qualifier": "FAIR",
-      "sleep_duration_s": 28500,
-      "sleep_deep_s": 3900,
-      "sleep_light_s": 21300,
-      "sleep_rem_s": 3300,
-      "sleep_awake_s": 960,
-      "hrv_last_night_ms": 53,
-      "hrv_weekly_avg_ms": 57,
-      "hrv_status": "NONE",
-      "hrv_baseline_low_ms": null,
-      "hrv_baseline_high_ms": null,
-      "vo2_max": 63.0
-    },
     {
       "date": "2026-12-07",
       "steps": 4415,
@@ -384,15 +357,15 @@
     },
     {
       "date": "2026-12-19",
-      "steps": 4511,
-      "calories_total": 3100,
-      "calories_active": 1603,
+      "steps": 9584,
+      "calories_total": 3878,
+      "calories_active": 1789,
       "resting_hr_bpm": 46,
-      "stress_avg": 29,
+      "stress_avg": 39,
       "body_battery_high": 89,
-      "body_battery_low": 32,
+      "body_battery_low": 9,
       "body_battery_charged": 48,
-      "body_battery_drained": 57,
+      "body_battery_drained": 80,
       "intensity_moderate_min": 26,
       "intensity_vigorous_min": 24,
       "sleep_score": 84,
@@ -408,6 +381,20 @@
       "hrv_baseline_low_ms": 52,
       "hrv_baseline_high_ms": 63,
       "vo2_max": 64.0
+    },
+    {
+      "date": "2026-12-20",
+      "steps": 74,
+      "calories_total": 112,
+      "calories_active": 8,
+      "resting_hr_bpm": 51,
+      "stress_avg": 26,
+      "body_battery_high": 10,
+      "body_battery_low": 8,
+      "body_battery_charged": 2,
+      "body_battery_drained": 1,
+      "intensity_moderate_min": 0,
+      "intensity_vigorous_min": 0
     }
   ],
   "activities": [
@@ -674,47 +661,22 @@
       },
       "calories": 597.0,
       "elevation_gain_m": 18.0
-    },
-    {
-      "id": 25310032162,
-      "name": "Gothenburg Gravel/Unpaved Cycling",
-      "type": "gravel_cycling",
-      "start_local": "2026-12-06 10:24:12",
-      "duration_s": 11764.8291015625,
-      "distance_m": 82405.03125,
-      "distance_km": 82.405,
-      "avg_hr_bpm": 140.0,
-      "max_hr_bpm": 159.0,
-      "avg_pace_min_per_km": 2.38,
-      "training_load": 200.34161376953125,
-      "aerobic_te": 4.0,
-      "anaerobic_te": 1.399999976158142,
-      "hr_zone_min": {
-        "z1": 6.3,
-        "z2": 145.7,
-        "z3": 43.9,
-        "z4": 0.0,
-        "z5": 0.0
-      },
-      "calories": 2447.0,
-      "elevation_gain_m": 816.0
     }
   ],
   "aggregates": {
-    "activity_count": 12,
-    "total_duration_s": 60255.4,
-    "total_distance_km": 431.792,
-    "total_training_load": 1571.5,
+    "activity_count": 11,
+    "total_duration_s": 48490.6,
+    "total_distance_km": 349.387,
+    "total_training_load": 1371.1,
     "activities_by_type": {
       "strength_training": 4,
       "virtual_ride": 6,
-      "indoor_cycling": 1,
-      "gravel_cycling": 1
+      "indoor_cycling": 1
     },
-    "avg_sleep_score": 79.29,
-    "avg_hrv_last_night_ms": 54.86,
-    "avg_resting_hr_bpm": 47.0,
-    "avg_stress": 29.57,
+    "avg_sleep_score": 79.31,
+    "avg_hrv_last_night_ms": 55.0,
+    "avg_resting_hr_bpm": 47.21,
+    "avg_stress": 30.14,
     "fitness_age": {
       "chronologicalAge": 31,
       "fitnessAge": 25.82618846904556,
@@ -722,7 +684,7 @@
       "previousFitnessAge": 25.82618846904556,
       "components": {
         "vigorousDaysAvg": {
-          "value": 0.6,
+          "value": 0.8,
           "targetValue": 3,
           "potentialAge": 25.11840902921228,
           "priority": 2,
@@ -751,53 +713,52 @@
           "lastMeasurementDate": "2026-11-21"
         }
       },
-      "lastUpdated": "2026-12-19T00:00:00.0"
+      "lastUpdated": "2026-12-20T00:00:00.0"
     },
     "recovery": {
-      "latest_date": "2026-12-19",
-      "sleep_score": 84,
-      "hrv_last_night_ms": 54,
-      "hrv_vs_baseline": "in_range",
-      "body_battery_high": 89,
-      "stress_avg": 29,
-      "qualitative": "strong"
+      "latest_date": "2026-12-20",
+      "sleep_score": null,
+      "hrv_last_night_ms": null,
+      "hrv_vs_baseline": "unknown",
+      "body_battery_high": 10,
+      "stress_avg": 26,
+      "qualitative": "poor"
     }
   },
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-12-19T23:58:29.209476+00:00",
+  "generated_at": "2026-12-20T04:11:04.982300+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
   "summary": {
     "range": {
-      "start": "2026-12-06",
-      "end": "2026-12-19"
+      "start": "2026-12-07",
+      "end": "2026-12-20"
     },
-    "workouts": 12,
-    "hours": 16.74,
-    "distance_km": 431.792,
-    "training_load": 1571.5,
+    "workouts": 11,
+    "hours": 13.47,
+    "distance_km": 349.387,
+    "training_load": 1371.1,
     "activities_by_type": {
       "strength_training": 4,
       "virtual_ride": 6,
-      "indoor_cycling": 1,
-      "gravel_cycling": 1
+      "indoor_cycling": 1
     },
-    "avg_sleep_score": 79.29,
-    "avg_hrv_last_night_ms": 54.86,
-    "avg_resting_hr_bpm": 47.0,
-    "avg_stress": 29.57,
-    "recovery_qualitative": "strong",
+    "avg_sleep_score": 79.31,
+    "avg_hrv_last_night_ms": 55.0,
+    "avg_resting_hr_bpm": 47.21,
+    "avg_stress": 30.14,
+    "recovery_qualitative": "poor",
     "recovery": {
-      "latest_date": "2026-12-19",
-      "sleep_score": 84,
-      "hrv_last_night_ms": 54,
-      "hrv_vs_baseline": "in_range",
-      "body_battery_high": 89,
-      "stress_avg": 29,
-      "qualitative": "strong"
+      "latest_date": "2026-12-20",
+      "sleep_score": null,
+      "hrv_last_night_ms": null,
+      "hrv_vs_baseline": "unknown",
+      "body_battery_high": 10,
+      "stress_avg": 26,
+      "qualitative": "poor"
     }
   },
   "recent_activities": [
@@ -921,17 +882,6 @@
       "avg_hr_bpm": 155.0,
       "aerobic_te": 3.5,
       "anaerobic_te": 1.600000023841858
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Gothenburg Gravel/Unpaved Cycling",
-      "type": "gravel_cycling",
-      "duration_min": 196.1,
-      "distance_km": 82.405,
-      "training_load": 200.34161376953125,
-      "avg_hr_bpm": 140.0,
-      "aerobic_te": 4.0,
-      "anaerobic_te": 1.399999976158142
     }
   ],
   "purpose": "agent-coaching",
