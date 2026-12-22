@@ -1,14 +1,14 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-22T11:49:38.521136+00:00
+Generated: 2026-12-22T18:21:14.550131+00:00
 Range: 2026-12-09 → 2026-12-22
 
 ## Summary
-- Workouts: 11
-- Time: 14.22 h
-- Distance: 372.442 km
-- Training load: 1302.0
-- Activities by type: {'virtual_ride': 6, 'strength_training': 4, 'indoor_cycling': 1}
+- Workouts: 12
+- Time: 14.98 h
+- Distance: 401.841 km
+- Training load: 1468.5
+- Activities by type: {'virtual_ride': 7, 'strength_training': 4, 'indoor_cycling': 1}
 
 ## Recovery
 - Qualitative: strong
@@ -18,6 +18,7 @@ Range: 2026-12-09 → 2026-12-22
 - Stress avg: 11
 
 ## Recent Activities
+- 2026-12-22: virtual_ride — Zwift - Minimum VO2max, 46.0 min, 29.399 km, load 166.4849395751953
 - 2026-12-20: virtual_ride — Zwift - Z2 wave 90min, 90.4 min, 54.026 km, load 80.82940673828125
 - 2026-12-19: strength_training — Strength, 51.8 min, None km, load 49.074432373046875
 - 2026-12-19: virtual_ride — Zwift -  3x20min, 90.2 min, 60.59 km, load 239.79220581054688
