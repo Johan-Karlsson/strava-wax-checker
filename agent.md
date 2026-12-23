@@ -1,6 +1,6 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-23T10:42:30.370851+00:00
+Generated: 2026-12-23T17:36:59.757555+00:00
 Range: 2026-12-10 → 2026-12-23
 
 ## Summary
@@ -15,7 +15,7 @@ Range: 2026-12-10 → 2026-12-23
 - Sleep score: 82
 - HRV (last night): 55 ms
 - Body Battery high: 89
-- Stress avg: 17
+- Stress avg: 19
 
 ## Recent Activities
 - 2026-12-22: virtual_ride — Zwift - Minimum VO2max, 46.0 min, 29.399 km, load 166.4849395751953
