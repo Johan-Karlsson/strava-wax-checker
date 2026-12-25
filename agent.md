@@ -1,6 +1,6 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-25T08:06:00.674776+00:00
+Generated: 2026-12-25T15:40:05.896959+00:00
 Range: 2026-12-12 → 2026-12-25
 
 ## Summary
@@ -15,7 +15,7 @@ Range: 2026-12-12 → 2026-12-25
 - Sleep score: 53
 - HRV (last night): 53 ms
 - Body Battery high: 83
-- Stress avg: 20
+- Stress avg: 24
 
 ## Recent Activities
 - 2026-12-24: road_biking — Gothenburg Road Cycling, 207.3 min, 101.363 km, load 166.60598754882812
