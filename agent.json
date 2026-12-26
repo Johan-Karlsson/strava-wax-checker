@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-12-26T18:28:51.746430+00:00",
+  "fetched_at": "2026-12-26T22:17:50.815309+00:00",
   "range": {
     "start": "2026-12-13",
     "end": "2026-12-26"
@@ -384,15 +384,15 @@
     },
     {
       "date": "2026-12-26",
-      "steps": 4898,
-      "calories_total": 1263,
-      "calories_active": 122,
+      "steps": 6916,
+      "calories_total": 1989,
+      "calories_active": 151,
       "resting_hr_bpm": 45,
-      "stress_avg": 19,
+      "stress_avg": 24,
       "body_battery_high": 98,
       "body_battery_low": 37,
-      "body_battery_charged": 61,
-      "body_battery_drained": 23,
+      "body_battery_charged": 63,
+      "body_battery_drained": 53,
       "intensity_moderate_min": 0,
       "intensity_vigorous_min": 0,
       "sleep_score": 83,
@@ -665,7 +665,7 @@
     "avg_sleep_score": 78.93,
     "avg_hrv_last_night_ms": 55.21,
     "avg_resting_hr_bpm": 47.07,
-    "avg_stress": 25.86,
+    "avg_stress": 26.21,
     "fitness_age": {
       "chronologicalAge": 31,
       "fitnessAge": 25.68696683600415,
@@ -710,14 +710,14 @@
       "hrv_last_night_ms": 52,
       "hrv_vs_baseline": "below",
       "body_battery_high": 98,
-      "stress_avg": 19,
+      "stress_avg": 24,
       "qualitative": "strong"
     }
   },
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-12-26T18:28:51.746430+00:00",
+  "generated_at": "2026-12-26T22:17:50.815309+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
@@ -739,7 +739,7 @@
     "avg_sleep_score": 78.93,
     "avg_hrv_last_night_ms": 55.21,
     "avg_resting_hr_bpm": 47.07,
-    "avg_stress": 25.86,
+    "avg_stress": 26.21,
     "recovery_qualitative": "strong",
     "recovery": {
       "latest_date": "2026-12-26",
@@ -747,7 +747,7 @@
       "hrv_last_night_ms": 52,
       "hrv_vs_baseline": "below",
       "body_battery_high": 98,
-      "stress_avg": 19,
+      "stress_avg": 24,
       "qualitative": "strong"
     }
   },
