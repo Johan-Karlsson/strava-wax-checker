@@ -1,14 +1,14 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-27T07:49:37.282084+00:00
+Generated: 2026-12-27T14:52:39.910831+00:00
 Range: 2026-12-14 → 2026-12-27
 
 ## Summary
-- Workouts: 9
-- Time: 12.23 h
-- Distance: 298.337 km
-- Training load: 1071.7
-- Activities by type: {'road_biking': 1, 'strength_training': 3, 'virtual_ride': 4, 'indoor_cycling': 1}
+- Workouts: 10
+- Time: 15.66 h
+- Distance: 398.759 km
+- Training load: 1336.4
+- Activities by type: {'road_biking': 2, 'strength_training': 3, 'virtual_ride': 4, 'indoor_cycling': 1}
 
 ## Recovery
 - Qualitative: strong
@@ -18,6 +18,7 @@ Range: 2026-12-14 → 2026-12-27
 - Stress avg: 14
 
 ## Recent Activities
+- 2026-12-27: road_biking — Gothenburg Road Cycling, 206.1 min, 100.422 km, load 264.6881103515625
 - 2026-12-24: road_biking — Gothenburg Road Cycling, 207.3 min, 101.363 km, load 166.60598754882812
 - 2026-12-23: strength_training — Strength, 48.4 min, None km, load 28.040191650390625
 - 2026-12-22: virtual_ride — Zwift - Minimum VO2max, 46.0 min, 29.399 km, load 166.4849395751953
