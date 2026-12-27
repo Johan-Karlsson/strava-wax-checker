@@ -1,21 +1,21 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-26T22:17:50.815309+00:00
-Range: 2026-12-13 → 2026-12-26
+Generated: 2026-12-27T01:40:36.384958+00:00
+Range: 2026-12-14 → 2026-12-27
 
 ## Summary
-- Workouts: 10
-- Time: 15.26 h
-- Distance: 401.888 km
-- Training load: 1213.3
-- Activities by type: {'road_biking': 1, 'strength_training': 3, 'virtual_ride': 5, 'indoor_cycling': 1}
+- Workouts: 9
+- Time: 12.23 h
+- Distance: 298.337 km
+- Training load: 1071.7
+- Activities by type: {'road_biking': 1, 'strength_training': 3, 'virtual_ride': 4, 'indoor_cycling': 1}
 
 ## Recovery
-- Qualitative: strong
-- Sleep score: 83
-- HRV (last night): 52 ms
-- Body Battery high: 98
-- Stress avg: 24
+- Qualitative: adequate
+- Sleep score: None
+- HRV (last night): None ms
+- Body Battery high: 49
+- Stress avg: 21
 
 ## Recent Activities
 - 2026-12-24: road_biking — Gothenburg Road Cycling, 207.3 min, 101.363 km, load 166.60598754882812
@@ -27,7 +27,6 @@ Range: 2026-12-13 → 2026-12-26
 - 2026-12-17: virtual_ride — Zwift - Z2 wave 90min, 91.1 min, 52.959 km, load 79.51162719726562
 - 2026-12-16: strength_training — Strength, 70.4 min, None km, load 25.895706176757812
 - 2026-12-15: indoor_cycling — Indoor Cycling, 38.3 min, None km, load 235.4303436279297
-- 2026-12-13: virtual_ride — Zwift - Z2 wave, 181.5 min, 103.551 km, load 141.65989685058594
 
 ## Notes
 - Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic.
