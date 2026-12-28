@@ -1,7 +1,7 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-27T23:05:00.921722+00:00
-Range: 2026-12-14 → 2026-12-27
+Generated: 2026-12-28T02:47:18.575014+00:00
+Range: 2026-12-15 → 2026-12-28
 
 ## Summary
 - Workouts: 10
@@ -11,11 +11,11 @@ Range: 2026-12-14 → 2026-12-27
 - Activities by type: {'road_biking': 2, 'strength_training': 3, 'virtual_ride': 4, 'indoor_cycling': 1}
 
 ## Recovery
-- Qualitative: strong
-- Sleep score: 75
-- HRV (last night): 52 ms
-- Body Battery high: 95
-- Stress avg: 31
+- Qualitative: adequate
+- Sleep score: None
+- HRV (last night): None ms
+- Body Battery high: 28
+- Stress avg: 22
 
 ## Recent Activities
 - 2026-12-27: road_biking — Gothenburg Road Cycling, 206.1 min, 100.422 km, load 264.6881103515625
