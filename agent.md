@@ -1,23 +1,24 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2026-12-29T11:34:51.541863+00:00
+Generated: 2026-12-29T19:04:16.125185+00:00
 Range: 2026-12-16 → 2026-12-29
 
 ## Summary
-- Workouts: 10
-- Time: 17.65 h
-- Distance: 499.628 km
-- Training load: 1237.9
-- Activities by type: {'virtual_ride': 5, 'road_biking': 2, 'strength_training': 3}
+- Workouts: 11
+- Time: 20.32 h
+- Distance: 601.21 km
+- Training load: 1384.6
+- Activities by type: {'virtual_ride': 6, 'road_biking': 2, 'strength_training': 3}
 
 ## Recovery
-- Qualitative: adequate
+- Qualitative: strong
 - Sleep score: 61
 - HRV (last night): 52 ms
-- Body Battery high: 73
-- Stress avg: 18
+- Body Battery high: 75
+- Stress avg: 23
 
 ## Recent Activities
+- 2026-12-29: virtual_ride — Zwift - Group Ride: Rapha Festive 500 Ride, 160.3 min, 101.582 km, load 146.7373504638672
 - 2026-12-28: virtual_ride — Zwift - Group Ride: Rapha Festive 500 Ride, 157.1 min, 100.869 km, load 136.96536254882812
 - 2026-12-27: road_biking — Gothenburg Road Cycling, 206.1 min, 100.422 km, load 264.6881103515625
 - 2026-12-24: road_biking — Gothenburg Road Cycling, 207.3 min, 101.363 km, load 166.60598754882812
