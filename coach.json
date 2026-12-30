@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-12-30T00:27:53.392098+00:00",
+  "fetched_at": "2026-12-30T14:58:05.305289+00:00",
   "range": {
     "start": "2026-12-17",
     "end": "2026-12-30"
@@ -359,15 +359,15 @@
     },
     {
       "date": "2026-12-29",
-      "steps": 8706,
-      "calories_total": 3534,
-      "calories_active": 1860,
+      "steps": 9061,
+      "calories_total": 3951,
+      "calories_active": 1862,
       "resting_hr_bpm": 48,
       "stress_avg": 23,
       "body_battery_high": 75,
       "body_battery_low": 17,
-      "body_battery_charged": 63,
-      "body_battery_drained": 39,
+      "body_battery_charged": 68,
+      "body_battery_drained": 46,
       "intensity_moderate_min": 0,
       "intensity_vigorous_min": 0,
       "sleep_score": 61,
@@ -386,11 +386,81 @@
     },
     {
       "date": "2026-12-30",
-      "body_battery_charged": null,
-      "body_battery_drained": null
+      "steps": 4068,
+      "calories_total": 3233,
+      "calories_active": 1868,
+      "resting_hr_bpm": 48,
+      "stress_avg": 18,
+      "body_battery_high": 100,
+      "body_battery_low": 40,
+      "body_battery_charged": 60,
+      "body_battery_drained": 24,
+      "intensity_moderate_min": 0,
+      "intensity_vigorous_min": 0,
+      "sleep_score": 82,
+      "sleep_qualifier": "GOOD",
+      "sleep_duration_s": 30420,
+      "sleep_deep_s": 4920,
+      "sleep_light_s": 22380,
+      "sleep_rem_s": 3120,
+      "sleep_awake_s": 900,
+      "hrv_last_night_ms": 59,
+      "hrv_weekly_avg_ms": 56,
+      "hrv_status": "BALANCED",
+      "hrv_baseline_low_ms": 52,
+      "hrv_baseline_high_ms": 62,
+      "vo2_max": 65.0
     }
   ],
   "activities": [
+    {
+      "id": 25554873872,
+      "name": "Zwift - Group Ride: Rapha Festive 500 Ride",
+      "type": "virtual_ride",
+      "start_local": "2026-12-30 11:00:33",
+      "duration_s": 9261.0,
+      "distance_m": 100746.4375,
+      "distance_km": 100.746,
+      "avg_hr_bpm": 134.0,
+      "max_hr_bpm": 147.0,
+      "avg_pace_min_per_km": 1.53,
+      "training_load": 129.9840545654297,
+      "aerobic_te": 3.5,
+      "anaerobic_te": 0.0,
+      "hr_zone_min": {
+        "z1": 0.2,
+        "z2": 153.9,
+        "z3": 0.2,
+        "z4": 0.0,
+        "z5": 0.0
+      },
+      "calories": 1715.0,
+      "elevation_gain_m": 153.0
+    },
+    {
+      "id": 25553069379,
+      "name": "Zwift - Crit Cross in Watopia",
+      "type": "virtual_ride",
+      "start_local": "2026-12-30 10:36:40",
+      "duration_s": 1345.0,
+      "distance_m": 13629.080078125,
+      "distance_km": 13.629,
+      "avg_hr_bpm": 128.0,
+      "max_hr_bpm": 140.0,
+      "avg_pace_min_per_km": 1.64,
+      "training_load": 27.928436279296875,
+      "aerobic_te": 2.0,
+      "anaerobic_te": 0.0,
+      "hr_zone_min": {
+        "z1": 4.4,
+        "z2": 17.7,
+        "z3": 0.0,
+        "z4": 0.0,
+        "z5": 0.0
+      },
+      "calories": 253.0,
+      "elevation_gain_m": 37.0
+    },
     {
       "id": 25543305537,
       "name": "Zwift - Group Ride: Rapha Festive 500 Ride",
@@ -633,19 +703,19 @@
     }
   ],
   "aggregates": {
-    "activity_count": 10,
-    "total_duration_s": 68918.6,
-    "total_distance_km": 601.21,
-    "total_training_load": 1358.7,
+    "activity_count": 12,
+    "total_duration_s": 79524.6,
+    "total_distance_km": 715.585,
+    "total_training_load": 1516.6,
     "activities_by_type": {
-      "virtual_ride": 6,
+      "virtual_ride": 8,
       "road_biking": 2,
       "strength_training": 2
     },
-    "avg_sleep_score": 77.15,
-    "avg_hrv_last_night_ms": 55.31,
-    "avg_resting_hr_bpm": 46.85,
-    "avg_stress": 26.08,
+    "avg_sleep_score": 77.5,
+    "avg_hrv_last_night_ms": 55.57,
+    "avg_resting_hr_bpm": 46.93,
+    "avg_stress": 25.5,
     "fitness_age": {
       "chronologicalAge": 31,
       "fitnessAge": 25.68696683600415,
@@ -685,19 +755,19 @@
       "lastUpdated": "2026-12-29T00:00:00.0"
     },
     "recovery": {
-      "latest_date": "2026-12-29",
-      "sleep_score": 61,
-      "hrv_last_night_ms": 52,
+      "latest_date": "2026-12-30",
+      "sleep_score": 82,
+      "hrv_last_night_ms": 59,
       "hrv_vs_baseline": "in_range",
-      "body_battery_high": 75,
-      "stress_avg": 23,
+      "body_battery_high": 100,
+      "stress_avg": 18,
       "qualitative": "strong"
     }
   },
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-12-30T00:27:53.392098+00:00",
+  "generated_at": "2026-12-30T14:58:05.305289+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
@@ -706,31 +776,53 @@
       "start": "2026-12-17",
       "end": "2026-12-30"
     },
-    "workouts": 10,
-    "hours": 19.14,
-    "distance_km": 601.21,
-    "training_load": 1358.7,
+    "workouts": 12,
+    "hours": 22.09,
+    "distance_km": 715.585,
+    "training_load": 1516.6,
     "activities_by_type": {
-      "virtual_ride": 6,
+      "virtual_ride": 8,
       "road_biking": 2,
       "strength_training": 2
     },
-    "avg_sleep_score": 77.15,
-    "avg_hrv_last_night_ms": 55.31,
-    "avg_resting_hr_bpm": 46.85,
-    "avg_stress": 26.08,
+    "avg_sleep_score": 77.5,
+    "avg_hrv_last_night_ms": 55.57,
+    "avg_resting_hr_bpm": 46.93,
+    "avg_stress": 25.5,
     "recovery_qualitative": "strong",
     "recovery": {
-      "latest_date": "2026-12-29",
-      "sleep_score": 61,
-      "hrv_last_night_ms": 52,
+      "latest_date": "2026-12-30",
+      "sleep_score": 82,
+      "hrv_last_night_ms": 59,
       "hrv_vs_baseline": "in_range",
-      "body_battery_high": 75,
-      "stress_avg": 23,
+      "body_battery_high": 100,
+      "stress_avg": 18,
       "qualitative": "strong"
     }
   },
   "recent_activities": [
+    {
+      "date": "2026-12-30",
+      "name": "Zwift - Group Ride: Rapha Festive 500 Ride",
+      "type": "virtual_ride",
+      "duration_min": 154.3,
+      "distance_km": 100.746,
+      "training_load": 129.9840545654297,
+      "avg_hr_bpm": 134.0,
+      "aerobic_te": 3.5,
+      "anaerobic_te": 0.0
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Zwift - Crit Cross in Watopia",
+      "type": "virtual_ride",
+      "duration_min": 22.4,
+      "distance_km": 13.629,
+      "training_load": 27.928436279296875,
+      "avg_hr_bpm": 128.0,
+      "aerobic_te": 2.0,
+      "anaerobic_te": 0.0
+    },
     {
       "date": "2026-12-29",
       "name": "Zwift - Group Ride: Rapha Festive 500 Ride",
