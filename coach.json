@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-12-30T14:58:05.305289+00:00",
+  "fetched_at": "2026-12-30T21:06:26.656985+00:00",
   "range": {
     "start": "2026-12-17",
     "end": "2026-12-30"
@@ -767,7 +767,7 @@
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-12-30T14:58:05.305289+00:00",
+  "generated_at": "2026-12-30T21:06:26.656985+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
