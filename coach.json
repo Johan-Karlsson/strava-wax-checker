@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-12-31T08:38:06.103154+00:00",
+  "fetched_at": "2026-12-31T16:44:27.025710+00:00",
   "range": {
     "start": "2026-12-18",
     "end": "2026-12-31"
@@ -387,15 +387,15 @@
     },
     {
       "date": "2026-12-31",
-      "steps": 50,
-      "calories_total": 667,
-      "calories_active": 0,
+      "steps": 4359,
+      "calories_total": 1425,
+      "calories_active": 60,
       "resting_hr_bpm": 47,
-      "stress_avg": 11,
+      "stress_avg": 16,
       "body_battery_high": 100,
       "body_battery_low": 47,
       "body_battery_charged": 53,
-      "body_battery_drained": 0,
+      "body_battery_drained": 30,
       "intensity_moderate_min": 0,
       "intensity_vigorous_min": 0,
       "sleep_score": 77,
@@ -691,7 +691,7 @@
     "avg_sleep_score": 76.57,
     "avg_hrv_last_night_ms": 55.5,
     "avg_resting_hr_bpm": 47.0,
-    "avg_stress": 24.79,
+    "avg_stress": 25.14,
     "fitness_age": {
       "chronologicalAge": 31,
       "fitnessAge": 25.68696683600415,
@@ -736,14 +736,14 @@
       "hrv_last_night_ms": 58,
       "hrv_vs_baseline": "in_range",
       "body_battery_high": 100,
-      "stress_avg": 11,
+      "stress_avg": 16,
       "qualitative": "strong"
     }
   },
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-12-31T08:38:06.103154+00:00",
+  "generated_at": "2026-12-31T16:44:27.025710+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
@@ -764,7 +764,7 @@
     "avg_sleep_score": 76.57,
     "avg_hrv_last_night_ms": 55.5,
     "avg_resting_hr_bpm": 47.0,
-    "avg_stress": 24.79,
+    "avg_stress": 25.14,
     "recovery_qualitative": "strong",
     "recovery": {
       "latest_date": "2026-12-31",
@@ -772,7 +772,7 @@
       "hrv_last_night_ms": 58,
       "hrv_vs_baseline": "in_range",
       "body_battery_high": 100,
-      "stress_avg": 11,
+      "stress_avg": 16,
       "qualitative": "strong"
     }
   },
