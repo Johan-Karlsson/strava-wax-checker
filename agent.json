@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "source": "garmin-connect-personal-api",
-  "fetched_at": "2026-12-31T01:40:43.413007+00:00",
+  "fetched_at": "2026-12-31T08:38:06.103154+00:00",
   "range": {
     "start": "2026-12-18",
     "end": "2026-12-31"
@@ -360,15 +360,15 @@
     },
     {
       "date": "2026-12-30",
-      "steps": 4068,
-      "calories_total": 3233,
-      "calories_active": 1868,
+      "steps": 4758,
+      "calories_total": 3971,
+      "calories_active": 1882,
       "resting_hr_bpm": 48,
-      "stress_avg": 18,
+      "stress_avg": 22,
       "body_battery_high": 100,
-      "body_battery_low": 40,
-      "body_battery_charged": 60,
-      "body_battery_drained": 24,
+      "body_battery_low": 36,
+      "body_battery_charged": 71,
+      "body_battery_drained": 42,
       "intensity_moderate_min": 0,
       "intensity_vigorous_min": 0,
       "sleep_score": 82,
@@ -387,8 +387,29 @@
     },
     {
       "date": "2026-12-31",
-      "body_battery_charged": null,
-      "body_battery_drained": null
+      "steps": 50,
+      "calories_total": 667,
+      "calories_active": 0,
+      "resting_hr_bpm": 47,
+      "stress_avg": 11,
+      "body_battery_high": 100,
+      "body_battery_low": 47,
+      "body_battery_charged": 53,
+      "body_battery_drained": 0,
+      "intensity_moderate_min": 0,
+      "intensity_vigorous_min": 0,
+      "sleep_score": 77,
+      "sleep_qualifier": "FAIR",
+      "sleep_duration_s": 30420,
+      "sleep_deep_s": 5700,
+      "sleep_light_s": 22380,
+      "sleep_rem_s": 2340,
+      "sleep_awake_s": 1740,
+      "hrv_last_night_ms": 58,
+      "hrv_weekly_avg_ms": 55,
+      "hrv_status": "BALANCED",
+      "hrv_baseline_low_ms": 53,
+      "hrv_baseline_high_ms": 63
     }
   ],
   "activities": [
@@ -667,10 +688,10 @@
       "road_biking": 2,
       "strength_training": 2
     },
-    "avg_sleep_score": 76.54,
-    "avg_hrv_last_night_ms": 55.31,
+    "avg_sleep_score": 76.57,
+    "avg_hrv_last_night_ms": 55.5,
     "avg_resting_hr_bpm": 47.0,
-    "avg_stress": 25.54,
+    "avg_stress": 24.79,
     "fitness_age": {
       "chronologicalAge": 31,
       "fitnessAge": 25.68696683600415,
@@ -710,19 +731,19 @@
       "lastUpdated": "2026-12-29T00:00:00.0"
     },
     "recovery": {
-      "latest_date": "2026-12-30",
-      "sleep_score": 82,
-      "hrv_last_night_ms": 59,
+      "latest_date": "2026-12-31",
+      "sleep_score": 77,
+      "hrv_last_night_ms": 58,
       "hrv_vs_baseline": "in_range",
       "body_battery_high": 100,
-      "stress_avg": 18,
+      "stress_avg": 11,
       "qualitative": "strong"
     }
   },
   "notes": [
     "Training Readiness / Training Status are not in Personal API; aggregates.recovery.qualitative is a local heuristic."
   ],
-  "generated_at": "2026-12-31T01:40:43.413007+00:00",
+  "generated_at": "2026-12-31T08:38:06.103154+00:00",
   "athlete": {
     "name": "3438c958-8aa9-4725-8600-e917bf16a894"
   },
@@ -740,18 +761,18 @@
       "road_biking": 2,
       "strength_training": 2
     },
-    "avg_sleep_score": 76.54,
-    "avg_hrv_last_night_ms": 55.31,
+    "avg_sleep_score": 76.57,
+    "avg_hrv_last_night_ms": 55.5,
     "avg_resting_hr_bpm": 47.0,
-    "avg_stress": 25.54,
+    "avg_stress": 24.79,
     "recovery_qualitative": "strong",
     "recovery": {
-      "latest_date": "2026-12-30",
-      "sleep_score": 82,
-      "hrv_last_night_ms": 59,
+      "latest_date": "2026-12-31",
+      "sleep_score": 77,
+      "hrv_last_night_ms": 58,
       "hrv_vs_baseline": "in_range",
       "body_battery_high": 100,
-      "stress_avg": 18,
+      "stress_avg": 11,
       "qualitative": "strong"
     }
   },
