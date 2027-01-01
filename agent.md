@@ -1,6 +1,6 @@
 # Training Summary — 3438c958-8aa9-4725-8600-e917bf16a894
 
-Generated: 2027-01-01T02:51:29.715476+00:00
+Generated: 2027-01-01T10:35:34.572158+00:00
 Range: 2026-12-19 → 2027-01-01
 
 ## Summary
@@ -12,10 +12,10 @@ Range: 2026-12-19 → 2027-01-01
 
 ## Recovery
 - Qualitative: strong
-- Sleep score: 77
-- HRV (last night): 58 ms
+- Sleep score: 81
+- HRV (last night): 59 ms
 - Body Battery high: 100
-- Stress avg: 16
+- Stress avg: 11
 
 ## Recent Activities
 - 2026-12-30: virtual_ride — Zwift - Group Ride: Rapha Festive 500 Ride, 154.3 min, 100.746 km, load 129.9840545654297
